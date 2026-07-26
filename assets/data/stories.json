@@ -1,0 +1,25 @@
+{
+  "stories": [
+    {
+      "id": "story_01",
+      "title": "The Brave Little Squirrel",
+      "gradeLevel": "Grade 3",
+      "content": "Sammy was a small squirrel with a very big, bushy tail. He lived in a tall oak tree at the edge of a green forest. Every morning, Sammy would wake up early and gather nuts for breakfast. One day, he saw a big, dark storm cloud coming toward the forest. The wind began to blow, and the trees started to sway. Sammy knew he had to be brave. He climbed down from his tree and helped his animal friends find shelter. He guided the baby rabbits to a hollow log. He showed the little birds to a cozy nest under the porch. When the storm passed, all the animals thanked Sammy. They said, \"You are the bravest squirrel in the forest!\" Sammy smiled and felt proud. He learned that being brave means helping others, even when you feel scared.",
+      "audioGuidePath": "assets/audio/guide_squirrel.mp3"
+    },
+    {
+      "id": "story_02",
+      "title": "The Magic Paintbrush",
+      "gradeLevel": "Grade 3",
+      "content": "Lily found a magic paintbrush in her grandmother's attic. When she painted with it, her drawings came to life! She painted a yellow butterfly, and it flew off the paper. She painted a red flower, and it bloomed right before her eyes. Lily was so excited. She wanted to paint everything. But then she learned an important lesson. The magic only worked when she painted with love and care. When she rushed, the paintings came out messy. So Lily took her time and painted beautiful things that made everyone smile.",
+      "audioGuidePath": "assets/audio/guide_paintbrush.mp3"
+    },
+    {
+      "id": "story_03",
+      "title": "The Friendly Dolphin",
+      "gradeLevel": "Grade 2",
+      "content": "In the deep blue ocean lived a friendly dolphin named Dolly. Dolly loved to play with all the sea creatures. She would splash with the seals and race with the turtles. One day, Dolly found a little fish that was lost. The fish was scared and did not know how to get home. Dolly said, \"Do not worry, I will help you!\" She asked the starfish for directions. She asked the seahorse which way to go. Finally, Dolly found the little fish's family. The fish family was so happy and thanked Dolly. Dolly learned that helping a friend is the best adventure of all.",
+      "audioGuidePath": "assets/audio/guide_dolphin.mp3"
+    }
+  ]
+}

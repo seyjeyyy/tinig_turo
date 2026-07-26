@@ -1,9 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
-import 'screens/dashboard_screen.dart';
-import 'screens/assessment_screen.dart';
-import 'screens/feedback_screen.dart';
-import 'screens/gradebook_screen.dart';
+import 'screens/main_shell.dart';
 import 'utils/app_theme.dart';
 
 void main() {
@@ -26,13 +23,7 @@ class TinigTuroApp extends StatelessWidget {
       title: 'Tinig Turo - Reading Adventure',
       debugShowCheckedModeBanner: false,
       theme: AppTheme.lightTheme,
-      initialRoute: '/',
-      routes: {
-        '/': (context) => const DashboardScreen(),
-        '/assessment': (context) => const AssessmentScreen(),
-        '/feedback': (context) => const FeedbackScreen(),
-        '/gradebook': (context) => const GradebookScreen(),
-      },
+      home: const MainShell(),
     );
   }
 }
